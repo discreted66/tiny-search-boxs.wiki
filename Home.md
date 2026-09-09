@@ -19,7 +19,3 @@ test
 
 
 
-
-
-
-https://st8tp3ajl0df3n8b8l8qu.apigateway-cn-beijing.volceapi.com/v1
