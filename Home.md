@@ -1,48 +1,223 @@
-AI帮写，文章总结
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" width="16.000000" height="16.000000" fill="none">
-	<defs>
-		<linearGradient id="paint_linear_0" x1="0.66015625" x2="14.3569803" y1="1.13085938" y2="15.8059635" gradientUnits="userSpaceOnUse">
-			<stop stop-color="rgb(68,154,255)" offset="0.00499924878" stop-opacity="1"/>
-			<stop stop-color="rgb(20,118,255)" offset="0.501534343" stop-opacity="1"/>
-			<stop stop-color="rgb(53,137,255)" offset="1" stop-opacity="1"/>
-		</linearGradient>
-	</defs>
-	<rect id="AI助手按钮-ai-star 1" width="16.000000" height="16.000000" x="0.000000" y="0.000000"/>
-	<rect id="AI助手按钮-ai-star" width="16.000000" height="16.000000" x="0.000000" y="0.000000"/>
-	<path id="形状结合" d="M5.21016 4.3979C5.84016 3.5979 6.31016 2.6779 6.58016 1.6779L6.62016 1.5079C6.65016 1.3879 6.72016 1.2879 6.81016 1.2279C6.84016 1.2079 6.88016 1.1879 6.91016 1.1679C7.17016 1.0679 7.50016 1.1679 7.59016 1.4979L7.66016 1.7479C8.42016 4.3979 10.5402 6.4479 13.2102 7.1179C13.2702 7.1379 13.3302 7.1579 13.3802 7.1879C13.5302 7.2879 13.6002 7.4679 13.5902 7.6279C13.5902 7.6979 13.5702 7.7679 13.5402 7.8279C13.4802 7.9479 13.3702 8.0479 13.2202 8.0879C10.4702 8.7779 8.30016 10.9479 7.61016 13.7079C7.50016 14.1479 6.94016 14.2079 6.71016 13.8779C6.68016 13.8279 6.65016 13.7779 6.64016 13.7079C6.03016 11.2979 4.30016 9.3379 2.03016 8.4179C1.71016 8.2879 1.37016 8.1779 1.03016 8.0879C0.900156 8.0579 0.810156 7.9879 0.750156 7.8979C0.690156 7.8079 0.660156 7.7079 0.660156 7.5979C0.660156 7.5279 0.680156 7.4479 0.710156 7.3779C0.730156 7.3279 0.770156 7.2779 0.810156 7.2379C0.850156 7.1979 0.900156 7.1679 0.950156 7.1379C0.980156 7.1279 1.01016 7.1179 1.04016 7.1079C2.73016 6.6879 4.19016 5.7079 5.24016 4.3779L5.21016 4.3979ZM12.4902 12.0079C12.7102 11.7879 12.8802 11.5079 12.9702 11.1979L12.9702 11.1479C13.0102 11.0479 13.0702 10.9679 13.1402 10.9179C13.3502 10.7779 13.6802 10.8479 13.7602 11.1479L13.7802 11.2179C13.9602 11.8279 14.4502 12.3079 15.0702 12.4679C15.2702 12.5179 15.3702 12.6879 15.3702 12.8579C15.3702 13.0179 15.2802 13.1779 15.1002 13.2379C15.0902 13.2379 15.0802 13.2379 15.0602 13.2479C14.4202 13.4079 13.9102 13.9179 13.7502 14.5579C13.6602 14.9079 13.2102 14.9579 13.0302 14.6879C13.0002 14.6479 12.9802 14.6079 12.9702 14.5579C12.8302 13.9979 12.4202 13.5379 11.8902 13.3279C11.8102 13.2979 11.7402 13.2679 11.6602 13.2479C11.4602 13.1979 11.3602 13.0279 11.3602 12.8579C11.3602 12.6879 11.4602 12.5179 11.6602 12.4679C11.9702 12.3879 12.2602 12.2279 12.4802 12.0079L12.4902 12.0079Z" fill="url(#paint_linear_0)" fill-rule="evenodd"/>
-</svg>
-develop开发需求和代码合入、走单
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" width="16.000000" height="16.000000" fill="none" customFrame="#000000">
-	<defs>
-		<linearGradient id="paint_linear_3" x1="1.5" x2="13.7978096" y1="1.70001221" y2="14.6810331" gradientUnits="userSpaceOnUse">
-			<stop stop-color="rgb(27,221,82)" offset="0.00499924878" stop-opacity="1"/>
-			<stop stop-color="rgb(0,185,64)" offset="0.501534343" stop-opacity="1"/>
-			<stop stop-color="rgb(16,182,59)" offset="1" stop-opacity="1"/>
-		</linearGradient>
-	</defs>
-	<rect id="数据开发平台" width="16.000000" height="16.000002" x="0.000000" y="0.000000"/>
-	<g id="组合 144532">
-		<path id="路径" d="M1.5 2.38422C1.5 2.00634 1.80633 1.70001 2.18421 1.70001L6.01271 1.70001C6.18808 1.70001 6.35439 1.77791 6.46666 1.91263L7.82282 3.54003C7.93509 3.67475 8.1014 3.75264 8.27677 3.75264L13.8158 3.75264C14.1937 3.75264 14.5 4.05896 14.5 4.43685L14.5 13.3316C14.5 13.7095 14.1937 14.0158 13.8158 14.0158L2.18421 14.0158C1.80633 14.0158 1.5 13.7095 1.5 13.3316L1.5 2.38422Z" fill="url(#paint_linear_3)" fill-rule="evenodd"/>
-		<path id="矢量 77" d="M8.96189 6.66242L7.70012 11.3583C7.65293 11.534 7.47771 11.635 7.30198 11.5878C7.12616 11.5406 7.02518 11.3654 7.07246 11.1896L8.33414 6.49375C8.38141 6.318 8.55664 6.217 8.73237 6.26423C8.9081 6.31144 9.00916 6.48665 8.96189 6.66242ZM10.5044 6.74031L12.3428 8.5737C12.4963 8.72669 12.4959 8.88053 12.3428 9.03396L10.5044 10.8673C10.3755 10.9958 10.1733 10.9956 10.0447 10.8667C9.91621 10.7378 9.91654 10.5356 10.0454 10.4071L11.6531 8.80382L10.0454 7.20058C9.91654 7.07206 9.91621 6.86983 10.0447 6.74096C10.1733 6.61208 10.3755 6.61179 10.5044 6.74031ZM5.4954 6.74031L3.65692 8.5737C3.50349 8.72669 3.50391 8.88053 3.65692 9.03396L5.4954 10.8673C5.62427 10.9958 5.82648 10.9956 5.95502 10.8667C6.08348 10.7378 6.08323 10.5356 5.95435 10.4071L4.34664 8.80382L5.95435 7.20058C6.08323 7.07206 6.08348 6.86983 5.95502 6.74096C5.82648 6.61208 5.62427 6.61179 5.4954 6.74031Z" fill="rgb(255,255,255)" fill-rule="evenodd"/>
-	</g>
-</svg>
-页面质量体验评分
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" width="16.000000" height="16.000000" fill="none" customFrame="#000000">
-	<rect id="行为分析 1" width="16.000002" height="16.000000" x="0.000000" y="0.000000"/>
-	<rect id="行为分析" width="16.000002" height="16.000000" x="0.000000" y="0.000000"/>
-	<path id="矢量 34" d="M14.0471 1.33405L1.95219 1.33405C1.251 1.33405 0.682617 1.90246 0.682617 2.60362L0.682617 11.4491C0.682617 12.1503 1.251 12.7187 1.95219 12.7187L14.0471 12.7187C14.7482 12.7187 15.3166 12.1503 15.3166 11.4491L15.3166 2.60362C15.3166 1.90246 14.7482 1.33405 14.0471 1.33405ZM13.4078 14.3853C13.6714 14.3853 13.885 14.5977 13.885 14.8597C13.885 15.112 13.6868 15.3182 13.4369 15.3332L2.5914 15.334C2.32779 15.334 2.1142 15.1217 2.1142 14.8597C2.1142 14.6074 2.31226 14.4011 2.56235 14.3862L13.4078 14.3853Z" fill="rgb(0,171,237)" fill-rule="evenodd"/>
-	<path id="矢量 35" d="M11.5566 4.14163L11.5566 9.0583C11.5566 9.24646 11.7044 9.39426 11.8926 9.39426C12.0807 9.39426 12.2285 9.24646 12.2285 9.0583L12.2285 4.14163C12.2285 3.9535 12.0807 3.80566 11.8926 3.80566C11.7044 3.80566 11.5566 3.9535 11.5566 4.14163ZM6.37824 4.9398L6.37824 9.0596C6.37824 9.24776 6.52604 9.39556 6.7142 9.39556C6.90234 9.39556 7.05014 9.24776 7.05014 9.0596L7.05014 4.9398C7.05014 4.75166 6.90234 4.60383 6.7142 4.60383C6.52604 4.60383 6.37824 4.75166 6.37824 4.9398ZM3.77344 6.56286L3.77344 9.05896C3.77344 9.24713 3.9212 9.39496 4.10937 9.39496C4.29754 9.39496 4.4453 9.24713 4.4453 9.05896L4.4453 6.56286C4.4453 6.37473 4.29754 6.2269 4.10937 6.2269C3.9212 6.2269 3.77344 6.37473 3.77344 6.56286ZM8.9505 9.05863L8.9505 6.7178C8.9505 6.52966 9.0983 6.38183 9.28647 6.38183C9.4746 6.38183 9.62241 6.52966 9.62241 6.7178L9.62241 9.05863C9.62241 9.24676 9.4746 9.3946 9.28647 9.3946C9.0983 9.3946 8.9505 9.24676 8.9505 9.05863Z" fill="rgb(255,255,255)" fill-rule="evenodd"/>
-</svg>
-本地工作目录桥接，修改UI
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" width="16.000000" height="16.000000" fill="none" customFrame="#000000">
-	<defs>
-		<linearGradient id="paint_linear_1" x1="1" x2="12.8130369" y1="2" y2="16.1100159" gradientUnits="userSpaceOnUse">
-			<stop stop-color="rgb(255,161,60)" offset="0.00499924878" stop-opacity="1"/>
-			<stop stop-color="rgb(255,132,0)" offset="0.501534343" stop-opacity="1"/>
-			<stop stop-color="rgb(255,146,30)" offset="1" stop-opacity="1"/>
-		</linearGradient>
-	</defs>
-	<rect id="原始视频" width="16.000000" height="16.000002" x="0.000000" y="0.000000"/>
-	<path id="路径" d="M12.3155 4.45861L14.2725 3.59408C14.5058 3.49084 14.7758 3.51201 14.99 3.65032C15.2042 3.78862 15.3334 4.02529 15.3333 4.27918L15.3333 11.7208C15.3334 11.9747 15.2042 12.2114 14.99 12.3497C14.7758 12.488 14.5058 12.5092 14.2725 12.4059L12.3155 11.5414L12.3155 12.4999C12.3155 13.3281 11.6403 13.9997 10.8071 14L2.50892 14C1.67557 14 1 13.3284 1 12.4999L1 3.50014C1 2.67164 1.67557 2 2.50892 2L10.8071 2C11.6403 2.00031 12.3155 2.67186 12.3155 3.50014L12.3155 4.45861Z" fill="url(#paint_linear_1)" fill-rule="evenodd"/>
-	<path id="路径" d="M4.66699 6.23921C4.66699 5.85053 5.0146 5.66669 5.40779 5.66669C5.53316 5.66669 5.68131 5.6877 5.80668 5.75598L8.62741 7.26345C8.96932 7.43154 9.10038 7.82022 8.91803 8.13537C8.85535 8.25093 8.75278 8.34022 8.62741 8.40325L5.80668 9.91073C5.68131 9.97901 5.56165 10 5.40779 10C5.0089 10 4.66699 9.81618 4.66699 9.4275L4.66699 6.23921Z" fill="rgb(255,255,255)" fill-rule="evenodd"/>
-</svg>
+[
+  {
+    "label": "任务描述",
+    "label_zh": "任务描述",
+    "label_en": "Description",
+    "field": "todo_desc",
+    "regexp": "/^.{1,256}$/",
+    "replace": true,
+    "position": ["collection"],
+    "groupKey": "基础属性"
+  },
+  {
+    "label": "业务子类",
+    "label_zh": "业务子类",
+    "label_en": "Sub Business Type",
+    "field": "sub_category_name",
+    "options": [
+      {
+        "item_id": "Perocess_Type_CBCCrmRepOfficePoolReReport",
+        "dict_id": "Perocess_Type",
+        "enum_field_value": "CBCCrmRepOfficePoolReReport",
+        "value_label_zh": "公海池打捞申请",
+        "value_label_en": "High Seas Pool Salvage Application",
+        "order_num": 5,
+        "status": 0,
+        "has_child": 0,
+        "parent_item_id": "Task_Category_Customer",
+        "description_zh": null,
+        "description_en": null,
+        "owner": null,
+        "parentValue": "Customer",
+        "id": "CBCCrmRepOfficePoolReReport",
+        "label": "公海池打捞申请"
+      },
+      {
+        "item_id": "Perocess_Type_crossWebsiteReport",
+        "dict_id": "Perocess_Type",
+        "enum_field_value": "crossWebsiteReport",
+        "value_label_zh": "跨站报备",
+        "value_label_en": "Cross-site registration",
+        "order_num": 6,
+        "status": 0,
+        "has_child": 0,
+        "parent_item_id": "Task_Category_Customer",
+        "description_zh": null,
+        "description_en": null,
+        "owner": null,
+        "parentValue": "Customer",
+        "id": "crossWebsiteReport",
+        "label": "跨站报备"
+      },
+      {
+        "item_id": "Perocess_Type_PotentialNATransferToBD",
+        "dict_id": "Perocess_Type",
+        "enum_field_value": "PotentialNATransferToBD",
+        "value_label_zh": "NA客户流转BD申请",
+        "value_label_en": "NA Customer Transfer BD Application",
+        "order_num": 6,
+        "status": 0,
+        "has_child": 0,
+        "parent_item_id": "Task_Category_Customer",
+        "description_zh": null,
+        "description_en": null,
+        "owner": null,
+        "parentValue": "Customer",
+        "id": "PotentialNATransferToBD",
+        "label": "NA客户流转BD申请"
+      },
+     
+    ],
+    "type": "checkbox",
+    "mergeTag": true,
+    "position": ["collection"],
+    "groupKey": "基础属性",
+    "parentField": "category_name"
+  },
+  {
+    "label": "状态",
+    "label_zh": "状态",
+    "label_en": "Status",
+    "field": "todo_status_name",
+    "options": [
+      {
+        "id": 0,
+        "label": "处理中"
+      },
+      {
+        "id": 1,
+        "label": "已完成"
+      }
+    ],
+    "type": "checkbox",
+    "mergeTag": true,
+    "position": ["collection"],
+    "groupKey": "基础属性"
+  },
+  {
+    "label": "责任人",
+    "label_zh": "责任人",
+    "label_en": "Owner",
+    "field": "handler_name",
+    "type": "custom",
+    "slotName": "autocomplete",
+    "replace": true,
+    "position": ["collection"],
+    "groupKey": "基础属性"
+  },
+  {
+    "label": "站点",
+    "label_zh": "站点",
+    "label_en": "Site",
+    "field": "site_name",
+    "options": [
+      {
+        "item_id": "site_type-CN",
+        "dict_id": "site_type",
+        "enum_field_value": "cn",
+        "value_label_zh": "中国站",
+        "value_label_en": "China",
+        "order_num": 1,
+        "status": 0,
+        "has_child": 0,
+        "children": [],
+        "parent_item_id": "",
+        "description_zh": null,
+        "description_en": null,
+        "owner": "",
+        "parent_value_label_zh": null,
+        "owner_domain_account": null,
+        "owner_name": null,
+        "parent_value_label_en": null,
+        "parent_enum_field_value": null,
+        "id": "cn",
+        "label": "中国站"
+      },
+      {
+        "item_id": "site_type-HK",
+        "dict_id": "site_type",
+        "enum_field_value": "hk",
+        "value_label_zh": "国际站",
+        "value_label_en": "International",
+        "order_num": 2,
+        "status": 0,
+        "has_child": 0,
+        "children": [],
+        "parent_item_id": "",
+        "description_zh": null,
+        "description_en": null,
+        "owner": "",
+        "parent_value_label_zh": null,
+        "owner_domain_account": null,
+        "owner_name": null,
+        "parent_value_label_en": null,
+        "parent_enum_field_value": null,
+        "id": "hk",
+        "label": "国际站"
+      },
+      {
+        "item_id": "site_type-EUR",
+        "dict_id": "site_type",
+        "enum_field_value": "eur",
+        "value_label_zh": "欧洲站",
+        "value_label_en": "Europe",
+        "order_num": 3,
+        "status": 0,
+        "has_child": 0,
+        "children": [],
+        "parent_item_id": "",
+        "description_zh": null,
+        "description_en": null,
+        "owner": "",
+        "parent_value_label_zh": null,
+        "owner_domain_account": null,
+        "owner_name": null,
+        "parent_value_label_en": null,
+        "parent_enum_field_value": null,
+        "id": "eur",
+        "label": "欧洲站"
+      }
+    ],
+    "type": "radio",
+    "replace": true,
+    "position": ["collection"],
+    "groupKey": "基础属性"
+  },
+  {
+    "label": "创建人",
+    "label_zh": "创建人",
+    "label_en": "Creator",
+    "field": "applicant_name",
+    "type": "custom",
+    "slotName": "autocomplete",
+    "replace": true,
+    "groupKey": "基础属性"
+  },
+  {
+    "label": "提交时间",
+    "label_zh": "提交时间",
+    "label_en": "Submitted At",
+    "field": "application_time",
+    "options": [
+      {
+        "id": "7",
+        "label": " 最近七天"
+      },
+      {
+        "id": "30",
+        "label": " 最近一个月"
+      },
+      {
+        "id": "90",
+        "label": " 最近三个月"
+      },
+      {
+        "id": "365",
+        "label": " 最近一年"
+      }
+    ],
+    "type": "radio",
+    "replace": true,
+    "groupKey": "基础属性"
+  }
+]
