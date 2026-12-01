@@ -1,3 +1,6 @@
+ // 非流式工具调用的底部 loading 兜底与上一轮残留 loading 清理，见 syncNonStreamingToolCallLoading
+              syncNonStreamingToolCallLoading({ choice, currentMessage, messages, updateCurrentMessage })
+
 type ToolCallProgressState = {
   thinking?: boolean
   toolCall?: Record<string, { status?: string }>
