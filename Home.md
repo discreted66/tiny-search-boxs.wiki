@@ -1,43 +1,24 @@
-要在免 F12 的独立浏览器插件中直接复用 Chrome 内置 Recorder 同款的高准确率元素定位与回放能力，核心方案是：在录制阶段引入 @medv/finder 生成高鲁棒性 CSS 选择器（并生成符合 Puppeteer Recording Schema 的标准 JSON），在回放阶段引入 Chrome 官方开源库 @puppeteer/replay 驱动浏览器执行。
-这样无需打开开发者工具，你也能在自己的插件里获得和 Chrome DevTools Recorder 几乎一致的稳定度与标准数据格式。
-
-一、 技术栈分工与原理
-
-
-模块	选用的开源库	解决的核心痛点
-1. 高准确率选择器生成	@medv/finder	跳过 React/Vue 生成的动态随机 class，自动按 id、data-* 属性、标签层级生成最短且唯一的高稳定性 CSS 选择器。
-2. 标准录制数据结构	Puppeteer Recording Schema	将录制的点击、输入、导航存为与 Chrome 内置 Recorder 完全兼容的 JSON 格式，方便未来直接导入 Chrome 或导出为脚本。
-3. 浏览器原生级回放	@puppeteer/replay + chrome.debugger	@puppeteer/replay 是 Chrome 团队用于驱动内置 Recorder 回放的官方底层库；通过自定义 RunnerExtension 结合 chrome.debugger（CDP 协议），可在插件内实现带智能等待的真实用户级操作回放。
-
-
-二、 工程初始化与打包配置
-
-由于浏览器插件的 content.js 和 background.js 无法直接运行未打包的 npm 模块，建议使用 Vite 或 esbuild 将依赖打包成单文件。
-
-1. 安装核心依赖
-
-bash
-npm init -y
-npm install @medv/finder @puppeteer/replay
-npm install -D esbuild
-请谨慎使用此类代码。
-
-2. 权限配置（manifest.json）
-
-要让 @puppeteer/replay 在免 F12 情况下发送底层真实鼠标/键盘事件，需要申请 debugger 权限：
-json
-{
-  "manifest_version": 3,
-  "name": "Chrome同款引擎录制插件",
-  "version": "1.0",
-  "permissions": ["activeTab", "scripting", "storage", "debugger"],
-  "action": { "default_popup": "popup.html" },
-  "background": { "service_worker": "dist/background.js" },
-  "content_scripts": [
-    {
-      "matches": ["<all_urls>"],
-      "js": ["dist/content.js"],
-      "run_at": "document_idle"
-    }
-  ]
-}
+介绍常见代码安全漏洞问题，并以OpenTiny开源项目为例介绍
+智能化、可配置化、自文档化，以TinyVue组件库来介绍
+介绍内源运营相关skill能力及使用方式
+介绍会话套件的设计背景、核心实现、使用案例以及后续规划
+从大组件库插件到 Renderless 跨框架独立组件——以关注点分离与适配层抹平差异，实现一套源码同时服务 Vue2 与 Vue3
+分享几个AI开发的项目畅想未来AI开发的模式
+介绍如何操作让AI从选题 → 写作计划  → 母稿 PR → Review 合入 → 外发文章等流程
+ 
+介绍workbuddy，使用workbuddy创作文档
+前端+nestJS/springboot相关知识
+介绍不同类别的视频如何生成
+分享使用muse进行的各种尝试
+OfficeAce 产品概览：核心功能一览，重点介绍多智能体协同、自定义智能体、定时任务、PPT 生成与预览webmcp-cli 联动自动发文：OfficeAce 如何通过 webmcp-cli 接入实现文章自动发布，打通智能体与浏览器的自动化链路
+--
+以 AI 输入框为例，分享如何通过 Vue 3 组合式组件设计，灵活拼装发送、附件、语音、模型选择等功能，轻松适配不同业务与多端布局。
+ 
+介绍index2发布流水线中三种灰度验证方式，并以CTS服务实际变更为例介绍
+介绍如果使用welink群助手，将群聊中的零散消息整理为任务、待回复问题和风险，并生成 AI 参考答案及跟进文档
+ 
+AI开发时代，为什么有的团队能一个月合并上万个 PR，实现数量级的研发吞吐量提升。分享几个相关的案例，了解其他项目开发方式，探讨给我们的启发。
+ 
+介绍 CLI WebSocket 桥接插件的核心原理，阐述如何通过该插件打通浏览器扩展与本地环境的**双向通信链路**。具体实现上，允许浏览器扩展通过本地 CLI 调用用户的 Bash 脚本，同时支持本地 Agent 经由 CLI 连接至浏览器扩展，从而实现对浏览器页面的远程控制。
+从用 Vue 的 defineCustomElement 封装 TrChat 出发，逐一分析渲染扩展、状态管理等问题
+介绍 eval harness
