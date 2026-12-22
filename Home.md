@@ -1,23 +1,38 @@
-介绍常见代码安全漏洞问题，并以OpenTiny开源项目为例介绍
-智能化、可配置化、自文档化，以TinyVue组件库来介绍
-介绍内源运营相关skill能力及使用方式
-介绍会话套件的设计背景、核心实现、使用案例以及后续规划
-从大组件库插件到 Renderless 跨框架独立组件——以关注点分离与适配层抹平差异，实现一套源码同时服务 Vue2 与 Vue3
-分享几个AI开发的项目畅想未来AI开发的模式
-介绍如何操作让AI从选题 → 写作计划  → 母稿 PR → Review 合入 → 外发文章等流程
- 
-介绍workbuddy，使用workbuddy创作文档
-前端+nestJS/springboot相关知识
-介绍不同类别的视频如何生成
-分享使用muse进行的各种尝试
-OfficeAce 产品概览：核心功能一览，重点介绍多智能体协同、自定义智能体、定时任务、PPT 生成与预览webmcp-cli 联动自动发文：OfficeAce 如何通过 webmcp-cli 接入实现文章自动发布，打通智能体与浏览器的自动化链路
-以 AI 输入框为例，分享如何通过 Vue 3 组合式组件设计，灵活拼装发送、附件、语音、模型选择等功能，轻松适配不同业务与多端布局。
- 
-介绍index2发布流水线中三种灰度验证方式，并以CTS服务实际变更为例介绍
-介绍如果使用welink群助手，将群聊中的零散消息整理为任务、待回复问题和风险，并生成 AI 参考答案及跟进文档
- 
-AI开发时代，为什么有的团队能一个月合并上万个 PR，实现数量级的研发吞吐量提升。分享几个相关的案例，了解其他项目开发方式，探讨给我们的启发。
- 
-介绍 CLI WebSocket 桥接插件的核心原理，阐述如何通过该插件打通浏览器扩展与本地环境的**双向通信链路**。具体实现上，允许浏览器扩展通过本地 CLI 调用用户的 Bash 脚本，同时支持本地 Agent 经由 CLI 连接至浏览器扩展，从而实现对浏览器页面的远程控制。
-从用 Vue 的 defineCustomElement 封装 TrChat 出发，逐一分析渲染扩展、状态管理等问题
-介绍 eval harness
+ console.log(`[webmcp-inject] 正在注入动态脚本: ${s.name}`)
+                  // 诊断打印：确认脚本是否是裸调用 registerTool 的写法，以及页面上下文里到底有哪些注册入口
+                  const modelCtx = (document as any).modelContext
+                  // 诊断打印：确认脚本是否是裸调用 registerTool 的写法，以及页面上下文里到底有哪些注册入口
+                  console.log(`[webmcp-inject] 注册前检查 ${s.name}:`, {
+                    modelContext: typeof modelCtx,
+                    registerToolOnContext: typeof modelCtx?.registerTool,
+                    globalRegisterTool: typeof (globalThis as any).registerTool,
+                    navigatorModelContext: typeof (navigator as any).modelContext
+                  })
+                  // 用户脚本源码对目标页面不保密。受页面 CSP 限制，new Function 可能在某些强 CSP 站点抛出 EvalError。
+                  // 同时把 modelContext 能力作为参数注入作用域：AI 生成的脚本常直接调用 registerTool，
+                  // 不写 `document.modelContext.registerTool`，在页面上会报 "registerTool is not defined"。
+                  const rawRegister = modelCtx?.registerTool?.bind(modelCtx)
+                  const registerTool = (tool: any, options?: any) => {
+                    if (tool && typeof tool === 'object' && typeof tool.execute !== 'function') {
+                      // 兼容 AI 生成时把执行函数写成 run/handler/call 等常见别名的脚本
+                      for (const key of ['run', 'handler', 'call', 'fn', 'action', 'invoke']) {
+                        if (typeof tool[key] === 'function') tool.execute = tool[key]
+                      }
+                      // SDK 的 registerTool 在 Promise 里异步校验，错误会变成 uncaught；这里同步抛出便于日志定位
+                      if (typeof tool.execute !== 'function') {
+                        throw new Error(`registerTool 参数缺少 execute 函数（实际字段：${Object.keys(tool).join(',')}）`)
+                      }
+                    }
+                    console.log(`[webmcp-inject] registerTool 参数 ${s.name}:`, {
+                      name: tool?.name,
+                      keys: tool && typeof tool === 'object' ? Object.keys(tool).join(',') : typeof tool,
+                      execute: typeof tool?.execute
+                    })
+                    return rawRegister(tool, options)
+                  }
+                  // 脚本若自己声明了 registerTool，注入同名形参会触发重复声明错误；此时退回原样执行
+                  const declaresOwnRegisterTool = /(?:const|let|var|function|class)\s+registerTool\b/.test(s.source)
+                  const run = declaresOwnRegisterTool
+                    ? new Function(s.source)
+                    : new Function('registerTool', 'unregisterTool', 'modelContext', s.source)
+                  run(registerTool, modelCtx?.unregisterTool?.bind(modelCtx), modelCtx)
